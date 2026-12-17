@@ -1,0 +1,20 @@
+{
+  "name": "som-autoral",
+  "version": "1.0.0",
+  "description": "Efeitos sonoros sintetizados em código, trilha composta nota por nota e mixagem em -14 LUFS para vídeo curto, com conferência de loudness e pico.",
+  "author": {
+    "name": "Luca Neves",
+    "url": "https://github.com/luca-neves"
+  },
+  "homepage": "https://github.com/luca-neves/som-autoral",
+  "repository": "https://github.com/luca-neves/som-autoral",
+  "license": "MIT",
+  "keywords": [
+    "audio",
+    "sound-design",
+    "musica",
+    "numpy",
+    "ffmpeg",
+    "video"
+  ]
+}

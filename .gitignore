@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# gerado pelo exemplo: fica só o mp3 e o espectrograma de saida/
+exemplos/vinheta/efeitos/
+exemplos/vinheta/stems/
+exemplos/vinheta/*.wav
+exemplos/vinheta/*.json
+exemplos/vinheta/saida/*.wav
